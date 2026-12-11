@@ -6,6 +6,7 @@ import { About } from "@/components/sections/About";
 import { Work } from "@/components/sections/Work";
 import { Experience } from "@/components/sections/Experience";
 import { Skills } from "@/components/sections/Skills";
+import { OnRotation } from "@/components/sections/OnRotation";
 import { Contact } from "@/components/sections/Contact";
 
 const Index = () => (
@@ -19,6 +20,7 @@ const Index = () => (
     <Marquee items={["campaigns", "ui/ux", "database", "web-dev", "ai/ml", "research"]} reverse />
     <Experience />
     <Skills />
+    <OnRotation />
     <Contact />
   </main>
 );

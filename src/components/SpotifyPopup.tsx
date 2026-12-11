@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowUpRight, X } from "lucide-react";
 import { Sticker } from "./Sticker";
@@ -39,9 +39,23 @@ const VinylRecord = ({ size = "sm" }: { size?: "sm" | "md" }) => {
 
 export const SpotifyPopup = () => {
   const [open, setOpen] = useState(false);
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!open) return undefined;
+
+    const handlePointerDown = (event: PointerEvent) => {
+      if (containerRef.current && !containerRef.current.contains(event.target as Node)) {
+        setOpen(false);
+      }
+    };
+
+    document.addEventListener("pointerdown", handlePointerDown);
+    return () => document.removeEventListener("pointerdown", handlePointerDown);
+  }, [open]);
 
   return (
-    <div className="fixed bottom-5 right-5 z-40 flex flex-col items-end">
+    <div ref={containerRef} className="fixed bottom-5 right-5 z-40 flex flex-col items-end">
       {/* Keep the popup & iframe mounted so music continues playing when minimized */}
       <motion.div
         initial={false}

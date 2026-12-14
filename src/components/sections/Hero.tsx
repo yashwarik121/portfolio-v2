@@ -11,6 +11,8 @@ export const Hero = () => {
         src={creationOfAdam}
         alt=""
         aria-hidden="true"
+        decoding="async"
+        fetchPriority="high"
         className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-35 dark:opacity-25"
       />
       {/* grid lines over the painting */}
@@ -59,6 +61,8 @@ export const Hero = () => {
               alt="Editorial collage portrait of Yash Warik"
               width={896}
               height={1216}
+              decoding="async"
+              fetchPriority="high"
               className="relative w-full border-2 border-foreground object-cover shadow-[8px_8px_0_0_hsl(var(--foreground))]"
             />
             <div className="absolute -bottom-4 -left-4 rotate-[-6deg]">

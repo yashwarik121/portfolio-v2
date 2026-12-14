@@ -33,6 +33,7 @@ export const Contact = () => (
             src={contactArt}
             alt="Vintage telephone collage"
             loading="lazy"
+            decoding="async"
             width={896}
             height={1024}
             className="relative w-full border-2 border-background shadow-[8px_8px_0_0_hsl(var(--hot))]"

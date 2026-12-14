@@ -8,7 +8,7 @@ export const About = () => (
       alt=""
       aria-hidden="true"
       loading="lazy"
-      className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-30 dark:opacity-25"
+      className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-15 dark:opacity-15"
     />
     <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6">
       <div className="mb-10 flex flex-wrap items-end justify-between gap-4 md:mb-16 md:gap-6">

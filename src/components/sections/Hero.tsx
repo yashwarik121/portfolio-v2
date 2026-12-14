@@ -2,16 +2,26 @@ import { motion } from "framer-motion";
 import { Sticker } from "../Sticker";
 import { ArrowDownRight } from "lucide-react";
 import heroPortrait from "@/assets/hero-portrait.jpg";
+import creationOfAdam from "@/assets/creation-of-adam.jpg";
 
 export const Hero = () => {
   return (
-    <section className="relative noise grid-paper min-h-screen overflow-hidden border-b-2 border-foreground">
+    <section className="relative noise min-h-screen overflow-hidden border-b-2 border-foreground">
+      <img
+        src={creationOfAdam}
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-35 dark:opacity-25"
+      />
+      {/* grid lines over the painting */}
+      <div className="pointer-events-none absolute inset-0 grid-paper" />
+
       {/* floating blobs */}
       <div className="pointer-events-none absolute -left-20 top-32 h-72 w-72 blob bg-hot/30 mix-blend-multiply dark:mix-blend-screen" />
       <div className="pointer-events-none absolute right-10 top-1/2 h-96 w-96 blob bg-acid/30 mix-blend-multiply dark:mix-blend-screen" style={{ animationDelay: "-4s" }} />
       <div className="pointer-events-none absolute bottom-10 left-1/3 h-64 w-64 blob bg-highlight/40 mix-blend-multiply dark:mix-blend-screen" style={{ animationDelay: "-8s" }} />
 
-      <div className="relative mx-auto max-w-7xl px-4 pt-28 pb-16 sm:px-6 md:pt-44 md:pb-20">
+      <div className="relative z-10 mx-auto max-w-7xl px-4 pt-28 pb-16 sm:px-6 md:pt-44 md:pb-20">
         <div className="mb-8 flex flex-wrap items-center gap-3">
           <Sticker color="hot" rotate={-4}>● Available ‘26</Sticker>
           <Sticker color="acid" rotate={2}>bombae.</Sticker>

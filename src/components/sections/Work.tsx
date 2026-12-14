@@ -97,10 +97,10 @@ export const Work = () => (
         {projects.map((p, i) => (
           <motion.article
             key={p.no}
-            initial={{ opacity: 0, y: 36, rotate: i % 2 === 0 ? -2 : 2 }}
+            initial={{ opacity: 0, y: 20, rotate: i % 2 === 0 ? -1.5 : 1.5 }}
             whileInView={{ opacity: 1, y: 0, rotate: i % 2 === 0 ? -0.4 : 0.4 }}
-            viewport={{ once: true, margin: "-80px" }}
-            transition={{ duration: 0.55, delay: i * 0.06, ease: [0.22, 1, 0.36, 1] }}
+            viewport={{ once: true, margin: "120px" }}
+            transition={{ duration: 0.25, delay: (i % 2) * 0.03, ease: [0.22, 1, 0.36, 1] }}
             whileHover={{ y: -8, rotate: 0 }}
             className="group relative overflow-hidden border-2 border-foreground bg-background p-5 sm:p-8 transition-shadow hover:shadow-[8px_8px_0_0_hsl(var(--foreground))]"
           >

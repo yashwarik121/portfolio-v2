@@ -32,7 +32,6 @@ export const Contact = () => (
           <img
             src={contactArt}
             alt="Vintage telephone collage"
-            loading="lazy"
             decoding="async"
             width={896}
             height={1024}

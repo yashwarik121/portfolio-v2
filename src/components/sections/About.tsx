@@ -7,7 +7,6 @@ export const About = () => (
       src={lastSupper}
       alt=""
       aria-hidden="true"
-      loading="lazy"
       decoding="async"
       className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-15 dark:opacity-15"
     />

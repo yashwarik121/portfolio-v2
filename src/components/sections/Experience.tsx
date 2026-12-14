@@ -64,20 +64,20 @@ export const Experience = () => {
             >
               {/* Card 3 (exp3) */}
               <figure className={`absolute inset-0 rotate-[-8deg] origin-bottom-left transition-all duration-500 cubic-bezier(0.175, 0.885, 0.32, 1.275) group-hover/stack:rotate-[-22deg] group-hover/stack:-translate-x-10 group-hover/stack:-translate-y-4 hover:!scale-105 hover:!z-40 ${getCardStyle(2)}`}>
-                <img src={exp3} alt="Mumbai skyline collage" loading="lazy" decoding="async" width={768} height={1024}
+                <img src={exp3} alt="Mumbai skyline collage" decoding="async" width={768} height={1024}
                   className="w-full h-full object-cover border-2 border-foreground bg-white p-2 shadow-[4px_4px_0_0_hsl(var(--foreground))]" />
                 <figcaption className="absolute -bottom-3 -left-3 z-10"><Sticker color="cobalt" rotate={-4}>home base</Sticker></figcaption>
               </figure>
               
               {/* Card 2 (exp2) */}
               <figure className={`absolute inset-0 rotate-[6deg] origin-bottom-right transition-all duration-500 cubic-bezier(0.175, 0.885, 0.32, 1.275) group-hover/stack:rotate-[18deg] group-hover/stack:translate-x-10 group-hover/stack:-translate-y-2 hover:!scale-105 hover:!z-40 ${getCardStyle(1)}`}>
-                <img src={exp2} alt="Hands typing collage" loading="lazy" decoding="async" width={768} height={1024}
+                <img src={exp2} alt="Hands typing collage" decoding="async" width={768} height={1024}
                   className="w-full h-full object-cover border-2 border-foreground bg-white p-2 shadow-[4px_4px_0_0_hsl(var(--foreground))]" />
               </figure>
               
               {/* Card 1 (exp1) */}
               <figure className={`absolute inset-0 rotate-[-2deg] transition-all duration-500 cubic-bezier(0.175, 0.885, 0.32, 1.275) group-hover/stack:rotate-0 group-hover/stack:-translate-y-6 hover:!scale-105 hover:!z-40 ${getCardStyle(0)}`}>
-                <img src={exp1} alt="Office desk collage" loading="lazy" decoding="async" width={768} height={1024}
+                <img src={exp1} alt="Office desk collage" decoding="async" width={768} height={1024}
                   className="w-full h-full object-cover border-2 border-foreground bg-white p-2 shadow-[6px_6px_0_0_hsl(var(--foreground))]" />
                 <figcaption className="absolute -top-3 -right-3 z-10"><Sticker color="hot" rotate={6}>field notes</Sticker></figcaption>
               </figure>

@@ -39,7 +39,16 @@ const VinylRecord = ({ size = "sm" }: { size?: "sm" | "md" }) => {
 
 export const SpotifyPopup = () => {
   const [open, setOpen] = useState(false);
+  const [hasOpened, setHasOpened] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
+
+  const toggleOpen = () => {
+    setOpen((prev) => {
+      const next = !prev;
+      if (next) setHasOpened(true);
+      return next;
+    });
+  };
 
   useEffect(() => {
     if (!open) return undefined;
@@ -106,21 +115,22 @@ export const SpotifyPopup = () => {
           </div>
         </div>
 
-        <iframe
-          title="Yash Warik Spotify Playlist"
-          src={EMBED_URL}
-          width="100%"
-          height="352"
-          frameBorder="0"
-          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-          loading="lazy"
-          className="block h-[300px] w-full sm:h-[352px]"
-        />
+        {hasOpened && (
+          <iframe
+            title="Yash Warik Spotify Playlist"
+            src={EMBED_URL}
+            width="100%"
+            height="352"
+            frameBorder="0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            className="block h-[300px] w-full sm:h-[352px]"
+          />
+        )}
       </motion.div>
 
       <button
         type="button"
-        onClick={() => setOpen((prev) => !prev)}
+        onClick={toggleOpen}
         aria-expanded={open}
         aria-label={open ? "Minimize music player" : "Open music player"}
         className="sticker inline-flex items-center gap-2.5 border-2 border-foreground bg-background px-3.5 py-2 font-mono text-xs font-bold uppercase tracking-tight"

@@ -11,7 +11,7 @@ export const Hero = () => {
       <div className="pointer-events-none absolute right-10 top-1/2 h-96 w-96 blob bg-acid/30 mix-blend-multiply dark:mix-blend-screen" style={{ animationDelay: "-4s" }} />
       <div className="pointer-events-none absolute bottom-10 left-1/3 h-64 w-64 blob bg-highlight/40 mix-blend-multiply dark:mix-blend-screen" style={{ animationDelay: "-8s" }} />
 
-      <div className="relative mx-auto max-w-7xl px-6 pt-36 pb-20 md:pt-44">
+      <div className="relative mx-auto max-w-7xl px-4 pt-28 pb-16 sm:px-6 md:pt-44 md:pb-20">
         <div className="mb-8 flex flex-wrap items-center gap-3">
           <Sticker color="hot" rotate={-4}>● Available ‘26</Sticker>
           <Sticker color="acid" rotate={2}>bombae.</Sticker>
@@ -41,7 +41,7 @@ export const Hero = () => {
             initial={{ opacity: 0, scale: 0.9, rotate: -6 }}
             animate={{ opacity: 1, scale: 1, rotate: 3 }}
             transition={{ duration: 0.9, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-            className="col-span-8 col-start-3 md:col-span-4 md:col-start-9 relative"
+            className="col-span-10 col-start-2 sm:col-span-8 sm:col-start-3 md:col-span-4 md:col-start-9 relative mt-4 md:mt-0"
           >
             <div className="absolute -inset-2 bg-hot/30 blob" />
             <img
@@ -90,7 +90,7 @@ export const Hero = () => {
           </motion.div>
         </div>
 
-        <div className="mt-16 flex items-center gap-4">
+        <div className="mt-12 flex flex-wrap items-center gap-4 md:mt-16">
           <a href="#work" className="sticker inline-flex items-center gap-2 border-2 border-foreground bg-foreground px-6 py-4 font-mono text-sm font-bold uppercase tracking-wider text-background">
             See the work <ArrowDownRight className="h-4 w-4" />
           </a>

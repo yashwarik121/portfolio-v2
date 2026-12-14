@@ -55,7 +55,7 @@ export const SpotifyPopup = () => {
   }, [open]);
 
   return (
-    <div ref={containerRef} className="fixed bottom-5 right-5 z-40 flex flex-col items-end">
+    <div ref={containerRef} className="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 flex flex-col items-end">
       {/* Keep the popup & iframe mounted so music continues playing when minimized */}
       <motion.div
         initial={false}
@@ -66,7 +66,7 @@ export const SpotifyPopup = () => {
         }}
         transition={{ type: "spring", stiffness: 360, damping: 28 }}
         aria-hidden={!open}
-        className={`absolute bottom-full right-0 mb-3 w-[calc(100vw-2.5rem)] max-w-[360px] border-2 border-foreground bg-background p-3 shadow-[6px_6px_0_0_hsl(var(--foreground))] ${
+        className={`absolute bottom-full right-0 mb-3 w-[calc(100vw-2rem)] max-w-[360px] border-2 border-foreground bg-background p-3 shadow-[6px_6px_0_0_hsl(var(--foreground))] ${
           open ? "pointer-events-auto" : "pointer-events-none"
         }`}
       >
@@ -114,7 +114,7 @@ export const SpotifyPopup = () => {
           frameBorder="0"
           allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
           loading="lazy"
-          className="block w-full"
+          className="block h-[300px] w-full sm:h-[352px]"
         />
       </motion.div>
 

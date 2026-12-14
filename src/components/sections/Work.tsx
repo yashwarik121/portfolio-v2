@@ -78,16 +78,16 @@ const projects = [
 ];
 
 export const Work = () => (
-  <section id="work" className="relative noise overflow-hidden border-b-2 border-foreground py-24">
+  <section id="work" className="relative noise overflow-hidden border-b-2 border-foreground py-16 md:py-24">
     <div className="pointer-events-none absolute -left-20 top-32 h-64 w-64 blob bg-hot/20 mix-blend-multiply dark:mix-blend-screen" />
     <div
       className="pointer-events-none absolute right-0 top-1/2 h-80 w-80 blob bg-cobalt/20 mix-blend-multiply dark:mix-blend-screen"
       style={{ animationDelay: "-6s" }}
     />
 
-    <div className="mx-auto max-w-7xl px-6">
-      <div className="mb-16 flex items-end justify-between gap-6">
-        <h2 className="font-display text-6xl font-black leading-[0.85] tracking-tighter md:text-8xl">
+    <div className="mx-auto max-w-7xl px-4 sm:px-6">
+      <div className="mb-10 flex flex-wrap items-end justify-between gap-4 md:mb-16 md:gap-6">
+        <h2 className="font-display text-5xl sm:text-6xl font-black leading-[0.85] tracking-tighter md:text-8xl">
           selected <em className="italic">work</em>
         </h2>
         <Sticker color="hot" rotate={-3}>06 things</Sticker>
@@ -102,7 +102,7 @@ export const Work = () => (
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.55, delay: i * 0.06, ease: [0.22, 1, 0.36, 1] }}
             whileHover={{ y: -8, rotate: 0 }}
-            className="group relative overflow-hidden border-2 border-foreground bg-background p-8 transition-shadow hover:shadow-[8px_8px_0_0_hsl(var(--foreground))]"
+            className="group relative overflow-hidden border-2 border-foreground bg-background p-5 sm:p-8 transition-shadow hover:shadow-[8px_8px_0_0_hsl(var(--foreground))]"
           >
             <div className={`absolute -right-12 -top-12 h-40 w-40 rounded-full ${p.color} opacity-80 mix-blend-multiply transition-transform duration-500 group-hover:scale-125 dark:mix-blend-screen blob`} />
             <div className="absolute inset-x-0 bottom-0 h-1 origin-left scale-x-0 bg-foreground transition-transform duration-500 group-hover:scale-x-100" />
@@ -112,7 +112,7 @@ export const Work = () => (
                 <span className="font-mono text-sm opacity-60">[{p.no}]</span>
                 <ArrowUpRight className="h-6 w-6 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
               </div>
-              <h3 className="mt-4 font-display text-5xl font-black leading-none tracking-tighter">{p.title}</h3>
+              <h3 className="mt-4 font-display text-3xl sm:text-4xl md:text-5xl font-black leading-none tracking-tighter">{p.title}</h3>
               <div className="mt-2 font-mono text-xs uppercase opacity-60">{p.org}</div>
               <p className="mt-6 font-grotesk text-lg leading-snug">{p.blurb}</p>
               <div className="mt-6 flex flex-wrap gap-2">

@@ -10,11 +10,11 @@ const links = [
 ];
 
 export const Contact = () => (
-  <section id="contact" className="relative noise overflow-hidden border-b-2 border-foreground bg-foreground py-32 text-background">
+  <section id="contact" className="relative noise overflow-hidden border-b-2 border-foreground bg-foreground py-20 md:py-32 text-background">
     <div className="pointer-events-none absolute -left-20 top-20 h-80 w-80 blob bg-hot/40" />
     <div className="pointer-events-none absolute -right-20 bottom-20 h-80 w-80 blob bg-acid/30" />
 
-    <div className="relative mx-auto max-w-7xl px-6">
+    <div className="relative mx-auto max-w-7xl px-4 sm:px-6">
       <div className="mb-10 flex flex-wrap items-center gap-3">
         <Sticker color="hot" rotate={-4}>let’s build</Sticker>
         <Sticker color="acid" rotate={3}>or just chat</Sticker>
@@ -48,13 +48,13 @@ export const Contact = () => (
             href={l.href}
             target={l.href.startsWith("http") ? "_blank" : undefined}
             rel="noreferrer"
-            className="group flex items-center justify-between border-2 border-background/80 px-5 py-5 transition-all hover:bg-background hover:text-foreground"
+            className="group flex items-center justify-between gap-3 border-2 border-background/80 px-4 py-4 sm:px-5 sm:py-5 transition-all hover:bg-background hover:text-foreground"
           >
-            <span className="flex items-center gap-4 font-mono text-base md:text-lg">
-              <l.icon className="h-5 w-5" />
-              {l.label}
+            <span className="min-w-0 flex items-center gap-3 sm:gap-4 font-mono text-xs sm:text-base md:text-lg">
+              <l.icon className="h-5 w-5 shrink-0" />
+              <span className="truncate">{l.label}</span>
             </span>
-            <span className="font-display text-2xl transition-transform group-hover:translate-x-1">→</span>
+            <span className="shrink-0 font-display text-2xl transition-transform group-hover:translate-x-1">→</span>
           </a>
         ))}
       </div>

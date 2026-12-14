@@ -8,10 +8,10 @@ const groups = [
 ];
 
 export const Skills = () => (
-  <section id="skills" className="relative noise border-b-2 border-foreground py-24">
-    <div className="mx-auto max-w-7xl px-6">
-      <div className="mb-16 flex items-end justify-between gap-6">
-        <h2 className="font-display text-6xl md:text-8xl font-black leading-[0.85] tracking-tighter">
+  <section id="skills" className="relative noise overflow-hidden border-b-2 border-foreground py-16 md:py-24">
+    <div className="mx-auto max-w-7xl px-4 sm:px-6">
+      <div className="mb-10 flex flex-wrap items-end justify-between gap-4 md:mb-16 md:gap-6">
+        <h2 className="font-display text-5xl sm:text-6xl md:text-8xl font-black leading-[0.85] tracking-tighter">
           tools of <em className="italic">the trade</em>
         </h2>
         <Sticker color="highlight" rotate={-4}>kit · 2026</Sticker>

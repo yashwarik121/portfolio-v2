@@ -10,7 +10,7 @@ import { SpotifyPopup } from "@/components/SpotifyPopup";
 import { Contact } from "@/components/sections/Contact";
 
 const Index = () => (
-  <main className="min-h-screen bg-background text-foreground">
+  <main className="min-h-screen overflow-x-clip bg-background text-foreground">
     <KineticCursor />
     <Nav />
     <Hero />

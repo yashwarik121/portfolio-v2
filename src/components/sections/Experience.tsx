@@ -32,10 +32,10 @@ export const Experience = () => {
   };
 
   return (
-    <section id="experience" className="relative noise border-b-2 border-foreground bg-bone py-24">
-      <div className="mx-auto max-w-7xl px-6">
-        <div className="mb-16 flex items-end justify-between gap-6">
-          <h2 className="font-display text-6xl md:text-8xl font-black leading-[0.85] tracking-tighter">
+    <section id="experience" className="relative noise overflow-hidden border-b-2 border-foreground bg-bone py-16 md:py-24">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6">
+        <div className="mb-10 flex flex-wrap items-end justify-between gap-4 md:mb-16 md:gap-6">
+          <h2 className="font-display text-5xl sm:text-6xl md:text-8xl font-black leading-[0.85] tracking-tighter">
             where <em className="italic text-hot">i've</em> been
           </h2>
           <Sticker color="cobalt" rotate={3}>résumé.txt</Sticker>
@@ -44,23 +44,23 @@ export const Experience = () => {
         <div className="grid gap-12 md:grid-cols-12">
           <ol className="md:col-span-8 relative border-l-2 border-foreground pl-8 md:pl-12">
             {exp.map((e, i) => (
-              <li key={i} className="group relative mb-12 last:mb-0">
+              <li key={i} className="group relative mb-10 last:mb-0 md:mb-12">
                 <span className="absolute -left-[42px] md:-left-[54px] top-2 h-4 w-4 rounded-full border-2 border-foreground bg-hot transition-all group-hover:scale-150" />
                 <div className="font-mono text-xs uppercase opacity-60">{e.when}</div>
-                <h3 className="mt-1 font-display text-4xl md:text-6xl font-black tracking-tighter">
+                <h3 className="mt-1 font-display text-3xl sm:text-4xl md:text-6xl font-black tracking-tighter">
                   {e.who}
-                  <span className="ml-3 font-grotesk text-base font-normal italic opacity-70">— {e.role}</span>
+                  <span className="mt-1 block sm:mt-0 sm:ml-3 sm:inline font-grotesk text-base font-normal italic opacity-70">— {e.role}</span>
                 </h3>
-                <p className="mt-3 max-w-2xl font-grotesk text-lg leading-snug">{e.what}</p>
+                <p className="mt-3 max-w-2xl font-grotesk text-base sm:text-lg leading-snug">{e.what}</p>
               </li>
             ))}
           </ol>
 
-          <aside className="md:col-span-4 relative flex flex-col items-center justify-center pt-8 md:pt-12 pb-16">
+          <aside className="md:col-span-4 relative flex flex-col items-center justify-center pt-6 pb-8 md:pt-12 md:pb-16">
             <div 
               onClick={cycleCard}
               title="Click to cycle photos"
-              className="group/stack relative w-full max-w-[280px] h-[380px] cursor-pointer"
+              className="group/stack relative w-full max-w-[240px] sm:max-w-[280px] h-[320px] sm:h-[380px] cursor-pointer"
             >
               {/* Card 3 (exp3) */}
               <figure className={`absolute inset-0 rotate-[-8deg] origin-bottom-left transition-all duration-500 cubic-bezier(0.175, 0.885, 0.32, 1.275) group-hover/stack:rotate-[-22deg] group-hover/stack:-translate-x-10 group-hover/stack:-translate-y-4 hover:!scale-105 hover:!z-40 ${getCardStyle(2)}`}>

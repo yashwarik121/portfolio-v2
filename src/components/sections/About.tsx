@@ -1,8 +1,16 @@
 import { Sticker } from "../Sticker";
+import lastSupper from "@/assets/last-supper.jpg";
 
 export const About = () => (
-  <section id="about" className="relative noise border-b-2 border-foreground bg-bone py-24">
-    <div className="mx-auto max-w-7xl px-6">
+  <section id="about" className="relative noise overflow-hidden border-b-2 border-foreground bg-bone py-24">
+    <img
+      src={lastSupper}
+      alt=""
+      aria-hidden="true"
+      loading="lazy"
+      className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-15 grayscale contrast-125 mix-blend-multiply dark:opacity-15 dark:mix-blend-screen"
+    />
+    <div className="relative z-10 mx-auto max-w-7xl px-6">
       <div className="mb-16 flex items-end justify-between gap-6">
         <h2 className="font-display text-6xl md:text-8xl font-black leading-[0.85] tracking-tighter">
           about <em className="italic text-hot">/</em> me

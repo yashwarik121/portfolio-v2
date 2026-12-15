@@ -7,6 +7,7 @@ import { Work } from "@/components/sections/Work";
 import { Experience } from "@/components/sections/Experience";
 import { Skills } from "@/components/sections/Skills";
 import { SpotifyPopup } from "@/components/SpotifyPopup";
+import { YashRainPopup } from "@/components/YashRainPopup";
 import { Contact } from "@/components/sections/Contact";
 
 const Index = () => (
@@ -21,6 +22,7 @@ const Index = () => (
     <Experience />
     <Skills />
     <Contact />
+    <YashRainPopup />
     <SpotifyPopup />
   </main>
 );

@@ -3,6 +3,7 @@ import { Sticker } from "../Sticker";
 import { ArrowDownRight } from "lucide-react";
 import heroPortrait from "@/assets/hero-portrait.jpg";
 import creationOfAdam from "@/assets/creation-of-adam.jpg";
+import { InteractiveGrid } from "../InteractiveGrid";
 
 export const Hero = () => {
   return (
@@ -15,8 +16,8 @@ export const Hero = () => {
         fetchPriority="high"
         className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-35 dark:opacity-25"
       />
-      {/* grid lines over the painting */}
-      <div className="pointer-events-none absolute inset-0 grid-paper" />
+      {/* interactive thread grid over the painting */}
+      <InteractiveGrid />
 
       {/* floating blobs */}
       <div className="pointer-events-none absolute -left-20 top-32 h-72 w-72 blob bg-hot/30 mix-blend-multiply dark:mix-blend-screen" />
